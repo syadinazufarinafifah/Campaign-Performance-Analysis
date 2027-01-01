@@ -309,3 +309,6 @@ Request more detailed data from the marketing team, particularly individual user
 **P2 — Monitor and Optimize Funnel Performance**
 
 Continue monitoring the funnel stages that show differences between the two campaigns. Pay particular attention to the earlier funnel stages in the Test Group and the Add-to-Cart to Purchase stage in the Control Group. These areas can be investigated further to identify opportunities to improve user activity and encourage more completed purchases.
+
+#### **Google Collab (Cleaning & Analysis):** https://colab.research.google.com/drive/16xZCbTiqNuFHijSR0Ee556k6S-GoOn7v?usp=sharing
+#### **Dashboard & Visualization:** https://datastudio.google.com/reporting/068b3954-7adf-4e33-bd90-7bb44d890f9e
