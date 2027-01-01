@@ -1,4 +1,5 @@
 # Marketing Campaign Performance & Optimizations
+<img width="2560" height="1440" alt="Thumbnail@2x" src="https://github.com/user-attachments/assets/a0fa042b-62f8-4561-9ef6-7adf90b5eff1" />
 
 # Table Of Content
 
