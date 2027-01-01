@@ -1,4 +1,20 @@
-# **PROJECT OVERVIEW**
+# Marketing Campaign Performance & Optimizations
+
+# Table Of Content
+
+1. [Overview](#overview)
+2. [Data Source](#data-source)
+3. [Data Analytics Workflow & Tools](#data-analytics-workflow--tools)
+4. [Data Cleaning](#data-cleaning--preparation)
+5. [Analysis Method & Feature Engineering](#analysis-method--feature-engineering)
+6. [Dashboard](#dashboard)
+7. [A/B Testing – Key Findings](#ab-testing--key-findings)
+8. [Aggregate Funnel Analysis – Key Findings](#aggregate-funnel-analysis--key-findings)
+9. [Marketing Cost Efficiency – Key Findings](#marketing-cost-efficiency--key-findings)
+10. [Conclusion](#conclusion)
+11. [Recommendations](#recommendations)
+
+# **OVERVIEW**
 
 This project focuses on evaluating marketing campaign performance through a comparative analysis of Control and Test Groups using an A/B testing approach. The analysis aims to understand how campaign variations influence marketing engagement, purchase activity, funnel performance, and advertising cost efficiency.
 
@@ -42,10 +58,6 @@ To evaluate and compare advertising cost efficiency between the Control and Test
 2. Which campaign group generates website clicks at a lower cost?
 3. Which campaign group demonstrates better cost efficiency in generating purchases?
 
-# **DATA ANALYTICS WORKFLOW & TOOLS**
-
-**Tools:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`), Looker Studio (Dashboard and Visualization)
-
 # **DATA SOURCE**
 
 **Platform:** Kaggle
@@ -58,6 +70,11 @@ To evaluate and compare advertising cost efficiency between the Control and Test
 | `test` | Represents the group exposed to the alternative marketing campaign, used to assess whether the campaign variation delivers better performance compared to the Control Group. | 10 columns |
 
 **Data Range:** 01-08-2019 to 30-08-2019 (One Month)
+
+# **DATA ANALYTICS WORKFLOW & TOOLS**
+<img width="1774" height="887" alt="Data Analytics Workflow Infographic" src="https://github.com/user-attachments/assets/06fd947e-4d0a-4281-b55c-1acae7af438f" />
+
+**Tools:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`), Looker Studio (Dashboard and Visualization)
 
 # **DATA CLEANING & PREPARATION**
 
@@ -137,6 +154,9 @@ Feature engineering is performed to derive additional metrics from the existing 
 | `Funnel Activity Comparison Summary` | A comparative summary of aggregate activity volumes and stage-to-stage activity ratios across the defined funnel stages for both campaign groups. | To identify differences in funnel activity patterns |
 | `Marketing Cost Summary` | A summary of advertising cost efficiency metrics, including CPC, CPM, and CPA, for both campaign groups. | To evaluate advertising expenditure efficiency |
 
+# **Dashboard**
+<img width="1110" height="914" alt="Screenshot 2027-01-01 105502" src="https://github.com/user-attachments/assets/85b15b69-3e11-4e85-8779-9aea44d3cddf" />
+
 # **A/B TESTING – KEY FINDINGS**
 
 **Overview**
@@ -170,6 +190,13 @@ Furthermore, the Control Group achieved a lower CPM (-40.14%) and CPA (-12.15%),
 | **CPM (USD)** | 21.03 | 35.13 | 67.06 |
 | **CPA (USD)** | 4.41 | 5.02 | 13.83 |
 | **Add-to-Cart Rate (%)** | 24.43 | 14.56 | -40.42 |
+
+#### **Conversion Performance: Control vs Test Groups**
+<img width="803" height="410" alt="PROJECT 2_Untitled Page_Bar chart (2)" src="https://github.com/user-attachments/assets/81a3096c-e8fc-4365-928e-38f1424cf1af" />
+
+
+#### **Daily Purchase Trends**
+<img width="803" height="393" alt="PROJECT 2_Untitled Page_Line chart" src="https://github.com/user-attachments/assets/34ce00df-24c6-40f5-ba3e-123e50cd1ce2" />
 
 ### **The Insights:**
 
@@ -207,6 +234,9 @@ However, the A/B Testing results show that the Control Group maintained a higher
 | **Add to Cart** | 66.88 | 46.45 | -30.55 |
 | **Purchase** | 40.21 | 58.33 | 45.05 |
 
+**Funnel Stage Activity Comparison: Control vs Test Groups**
+<img width="803" height="410" alt="PROJECT 2_Untitled Page_Bar chart (1)" src="https://github.com/user-attachments/assets/d42c6705-cb73-4a1b-b342-967451711125" />
+
 ### **The Insights:**
 
 ### **1. Control Group – Stronger Initial Funnel Activity**
@@ -227,7 +257,7 @@ The Test Group achieved a higher Add-to-Cart-to-Purchase activity ratio of 58.33
 
 Since the dataset records aggregated daily activities rather than individual user journeys, the analysis cannot establish whether the same users progressed through each funnel stage. Therefore, the findings provide directional insights into campaign activity patterns but should not be interpreted as a complete representation of individual customer journeys.
 
-# **MARKETING COST EFFICIENCY**
+# **MARKETING COST EFFICIENCY – KEY FINDINGS** 
 
 **Marketing Cost Summary**
 
@@ -236,6 +266,9 @@ Since the dataset records aggregated daily activities rather than individual use
 | **CPC (USD)** | 0.43 | 0.43 | -1.62 |
 | **CPM (USD)** | 21.03 | 35.13 | 67.06 |
 | **CPA (USD)** | 4.41 | 5.02 | 13.83 |
+
+**Marketing Cost Efficiency: Control vs Test Groups**
+<img width="797" height="404" alt="PROJECT 2_Untitled Page_Bar chart" src="https://github.com/user-attachments/assets/ead3d018-845c-4106-ba8b-b7eea0c77f18" />
 
 ### **The Insight:**
 
